@@ -8,8 +8,8 @@ Solo se corrige la versión más reciente.
 
 ## Qué hace y qué no hace este repositorio
 
-- Trae instrucciones en texto y un programa corto de Python que solo usa lo que Python ya incluye.
-- No tiene dependencias, conexiones a otros servicios, programas que arranquen solos ni acciones automáticas en GitHub.
+- Trae instrucciones en texto y dos programas de Python. El de Videos cortos solo usa lo que Python ya incluye. El de Creador de portadas usa Pillow y ffmpeg, que Claude instala solo si tú lo permites.
+- No tiene conexiones a otros servicios, programas que arranquen solos ni acciones automáticas en GitHub.
 - No pide ni guarda claves.
 
 ## Cómo cuidarte
