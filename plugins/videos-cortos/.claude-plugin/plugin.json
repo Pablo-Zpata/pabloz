@@ -1,0 +1,8 @@
+{
+  "name": "videos-cortos",
+  "version": "0.5.1",
+  "description": "De la idea al video listo para publicar en Reels, TikTok y Shorts: ficha de tu marca, ideas, guion para grabar y textos para cada red.",
+  "author": { "name": "Pablo Z" },
+  "license": "MIT",
+  "keywords": ["guiones", "reels", "tiktok", "shorts", "marketing", "contenido", "español"]
+}
