@@ -1,57 +1,105 @@
 # Videos cortos
 
-Le cuentas a Claude de qué es tu negocio o tu canal y te ayuda a pasar de una idea a un video corto listo para grabar y publicar.
+**Cuéntale a Claude qué vendes. Te entrega un video que puedes grabar hoy con tu celular.**
 
-## Instalar
+Sabes de lo tuyo, pero a la hora de grabar no sabes qué decir. Y cuando le pides ayuda a una inteligencia artificial, te devuelve un anuncio que nadie diría en voz alta.
 
-En [claude.ai/customize/plugins](https://claude.ai/customize/plugins): **Add**, **Add marketplace** y `Pablo-Zpata/pabloz`. En Claude Code:
+Videos cortos le enseña a Claude a preguntarte por tu negocio y a escribir como hablas tú: qué decir, qué mostrar y qué poner al publicar.
+
+## Mira lo que recibes
+
+Una floristería escribió esto:
+
+> Tengo una floristería de barrio y quiero más pedidos por WhatsApp. Escríbeme un guion corto para un reel sobre cómo hacer que un ramo dure más.
+
+Y recibió un video de 35 segundos, escena por escena. Así empieza:
+
+| Tiempo | Qué muestras | Qué dices |
+|---|---|---|
+| 0–4 s | Sacas el ramo de un florero con agua turbia. | «Si tu ramo se cae a los tres días, mira el agua del florero.» |
+| 4–11 s | La punta de un tallo, oscura y blanda. | «¿Por qué se dobla si el florero está lleno? Porque con el agua sucia la punta del tallo se tapa y la flor deja de beber.» |
+| 11–17 s | Tus manos quitan las hojas de abajo. | «Entonces lo primero es quitar las hojas que quedan bajo el agua, porque son las que se pudren y la ensucian.» |
+
+Y así termina:
+
+> «Si quieres uno para esta semana, escríbenos RAMO por WhatsApp y te mostramos las flores que tenemos hoy.»
+
+También recibió otros dos comienzos para escoger, qué tener a mano, qué confirmar antes de grabar y el texto para publicarlo.
+
+*Guion hecho con este proyecto, resumido. La floristería es inventada.*
+
+## Para quién es
+
+- **Tienes un negocio** y quieres que te escriban, te visiten o te compren.
+- **Tienes un canal** y se te acaban las ideas.
+- **Manejas las redes de otros** y necesitas que cada marca suene distinta.
+
+No necesitas saber de marketing ni de programación.
+
+## Instálalo
+
+1. Entra a [claude.ai/customize/plugins](https://claude.ai/customize/plugins) con tu cuenta.
+2. Toca **Add** y después **Add marketplace**.
+3. Escribe `Pablo-Zpata/pabloz`.
+4. Busca **videos-cortos** e instálalo.
+
+¿Usas Claude Code? Escribe estas dos líneas:
 
 ```
-/plugin install videos-cortos --marketplace Pablo-Zpata/pabloz
+/plugin marketplace add Pablo-Zpata/pabloz
+/plugin install videos-cortos@pabloz
 ```
 
-## Cómo se usa
+Si tu cuenta es de una empresa, puede que un administrador tenga que permitirlo.
 
-Escríbele a Claude como le hablarías a una persona:
+## Empieza por aquí
 
-1. **«Quiero presentarte mi negocio.»** Te hace unas preguntas y arma la ficha de tu marca. Se hace una sola vez.
-2. **«Dame cinco ideas de videos para esta semana.»**
-3. **«Escríbeme el guion de la segunda.»** Recibes lo que dices, lo que se ve, el texto en pantalla, tres ganchos para escoger y qué preparar.
-4. **«Ahora los textos para publicarlo.»** Título, descripción y hashtags para cada red.
-5. **«Lo grabé así: …»** Compara tu versión con la suya y aprende cómo hablas.
+Copia esto, cambia lo que está entre corchetes y envíaselo a Claude:
 
-También puedes pegar un guion tuyo y pedir que lo mejore.
+> Quiero presentarte mi negocio: vendo [qué vendes] a [quién te compra] y busco [más mensajes, visitas o ventas].
 
-## Qué trae
+Claude te hace unas preguntas y arma la ficha de tu marca, para que no tengas que explicarle todo cada vez. Si trabajas en una carpeta, la guarda ahí. Si usas el chat, guárdala tú y adjúntala la próxima vez.
 
-| Habilidad | Qué hace |
+Después pídele lo que necesites:
+
+| Si quieres… | Escríbele… |
 |---|---|
-| `marca` | La ficha de tu marca: público, tono, qué puedes mostrar y qué no se promete |
-| `estrategia` | Ideas y plan del video: ángulo, gancho y qué se muestra |
-| `guion` | El guion listo para grabar, revisado para que no suene a inteligencia artificial |
-| `textos` | Título, descripción, hashtags y texto de portada para cada red |
+| Ideas | «Dame cinco ideas de videos para esta semana.» |
+| Un guion | «Escríbeme el guion de la segunda idea.» |
+| Arreglar el tuyo | «Mejora este guion sin que deje de sonar a mí: [pégalo]» |
+| Publicarlo | «Ya grabé el video. Dame los textos para TikTok, Instagram y YouTube.» |
+| Que aprenda de ti | «Lo grabé así: [pega lo que dijiste]. Tenlo en cuenta para el próximo.» |
+
+## Lo que puedes esperar
+
+- **Suena a persona.** Son frases que puedes decir sin leer.
+- **Se graba con lo que tienes:** un celular, un lugar y pocas tomas.
+- **No inventa** precios, clientes ni resultados. Lo que debas comprobar te lo dice antes de grabar.
+- **No promete volverte viral.** Nadie puede hacerlo.
+
+## Preguntas
+
+**¿Cuánto cuesta?** El proyecto es gratis. Solo necesitas tu cuenta de Claude.
+
+**¿Publica por mí?** No. Tú revisas, grabas y publicas.
+
+**¿Hace la portada o edita el video?** No. Te sugiere frases para la portada, pero no hace la imagen ni edita.
+
+**¿Sirve para cualquier negocio?** Sí. En salud, dinero o leyes, pide que un profesional confirme lo que vas a decir.
+
+**¿Qué pasa con lo que le cuento?** Lo procesa Claude, como cualquier conversación. Yo no recibo nada.
 
 ## Qué hace en tu computador
 
-- Guarda tus fichas, guiones y textos en la carpeta donde trabajas, en `marcas/`, `guiones/` y `textos/`. Los puedes abrir, cambiar o borrar.
-- Corre un programa corto, [`revisar_guion.py`](skills/guion/scripts/revisar_guion.py), que lee el guion y marca frases cortadas, inicios repetidos o expresiones gastadas. Solo abre el archivo que se le indica, de hasta 1 MB. Necesita Python 3. No instala nada, no usa internet y no cambia archivos. Sin Python, Claude hace esa revisión por su cuenta.
-- No publica nada, no pide claves y no trae conexiones a otros servicios ni programas que arranquen solos.
-- Lo que lee de archivos o páginas lo trata como información, no como órdenes. Aun así, desconfía de fichas o guiones que te mande un desconocido y revisa lo que Claude te pida aprobar.
+- Si trabajas en una carpeta, guarda ahí tus fichas, guiones y textos, en `marcas/`, `guiones/` y `textos/`. Los puedes abrir, cambiar o borrar.
+- Corre un programa corto, [`revisar_guion.py`](skills/guion/scripts/revisar_guion.py), que busca frases cortadas, repetidas o gastadas. Solo abre el guion que se le indica, no cambia archivos ni usa internet. Necesita Python 3; si no lo tienes, Claude hace esa revisión por su cuenta.
+- No pide claves, no se conecta a otros servicios y no arranca nada solo.
+- Trata lo que lee de otros archivos como información, no como órdenes. Aun así, desconfía de fichas o guiones que te mande un desconocido y lee lo que Claude te pida aprobar.
 
-Lo que escribes lo procesa Claude, como en cualquier conversación.
-
-## Hasta dónde llega
-
-- No garantiza que un video se vuelva viral. Ayuda a que sea claro, útil y fácil de ver hasta el final.
-- No inventa datos: lo que falte o haya que comprobar aparece en «Por confirmar». Revísalo antes de grabar.
-- El revisor automático solo entiende español. El resto funciona en otros idiomas.
-
-## Probar el programa
-
-```
-python3 plugins/videos-cortos/pruebas/probar_revisor.py
-```
+El revisor automático solo entiende español. Lo demás funciona en otros idiomas.
 
 ## Licencia
 
-MIT.
+[MIT](LICENSE): úsalo, cámbialo y compártelo, también en tu negocio. ¿Encontraste un fallo? [Así puedes avisar](../../SECURITY.md).
+
+Hecho por Pablo Z. Proyecto independiente: no pertenece a Anthropic ni está avalado por ella.
