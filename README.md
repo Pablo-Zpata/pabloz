@@ -10,17 +10,22 @@
 
 ## Instálalo
 
-1. Entra a [claude.ai/customize/plugins](https://claude.ai/customize/plugins) con tu cuenta.
-2. Toca **Add** y después **Add marketplace**.
-3. Escribe `Pablo-Zpata/pabloz`.
-4. Busca **videos-cortos** e instálalo.
+Se hace una sola vez. Después solo le escribes a Claude.
 
-¿Usas Claude Code? Escribe estas dos líneas:
+**En la web o la app de Claude**
+
+1. En el menú de la izquierda, toca **Plugins** ([o entra por aquí](https://claude.ai/customize/plugins)).
+2. Toca **Añadir** (*Add*) y escoge la opción de agregar un *marketplace*.
+3. Pega `Pablo-Zpata/pabloz` y confirma.
+4. Videos cortos aparece en «De tus marketplaces». **Todavía falta instalarlo:** ábrelo y añádelo.
+
+**En Claude Code**, con una sola línea:
 
 ```
-/plugin marketplace add Pablo-Zpata/pabloz
-/plugin install videos-cortos@pabloz
+/plugin install videos-cortos --marketplace Pablo-Zpata/pabloz
 ```
+
+Si no la reconoce, actualiza Claude Code.
 
 Antes de instalar cualquier plugin, de aquí o de otra parte, mira qué hace. Cada proyecto lo explica en su página.
 
