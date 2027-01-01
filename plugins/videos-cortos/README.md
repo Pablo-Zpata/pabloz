@@ -88,7 +88,7 @@ Después pídele lo que necesites:
 
 **¿Publica por mí?** No. Tú revisas, grabas y publicas.
 
-**¿Hace la portada o edita el video?** No. Te sugiere frases para la portada, pero no hace la imagen ni edita.
+**¿Hace la portada o edita el video?** No edita. Te sugiere frases para la portada; la imagen la hace [Creador de portadas](../creador-de-portadas/README.md), que también es gratis.
 
 **¿Sirve para cualquier negocio?** Sí. En salud, dinero o leyes, pide que un profesional confirme lo que vas a decir.
 
