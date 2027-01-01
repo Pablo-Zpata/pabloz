@@ -7,6 +7,11 @@
       "name": "videos-cortos",
       "source": "./plugins/videos-cortos",
       "description": "De la idea al video listo para publicar en Reels, TikTok y Shorts: ficha de tu marca, ideas, guion para grabar y textos para cada red."
+    },
+    {
+      "name": "creador-de-portadas",
+      "source": "./plugins/creador-de-portadas",
+      "description": "Hace la portada de tu video corto con sus propias escenas: dibuja varias ideas, revisa cuáles se entienden en pequeño y te entrega las tres mejores."
     }
   ]
 }
