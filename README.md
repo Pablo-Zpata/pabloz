@@ -1,35 +1,32 @@
 # Pablo Z para Claude
 
-Proyectos gratuitos para crear contenido y hacer marketing con Claude. Instalas solo el que necesites.
+**Herramientas gratuitas para que Claude te ayude a vender y a crear contenido, aunque no sepas de tecnología.**
 
-| Proyecto | Para qué sirve |
+| Proyecto | Qué resuelve |
 |---|---|
-| [**Videos cortos**](plugins/videos-cortos/README.md) | Pasar de una idea a un Reel, TikTok o Short listo para publicar: ideas, guion y textos |
+| [**Videos cortos**](plugins/videos-cortos/README.md) | No sabes qué decir en tus videos. Le cuentas qué vendes y recibes la idea, el guion y los textos para publicar. |
 
-## Instalar
+**[Mira un ejemplo y aprende a usarlo →](plugins/videos-cortos/README.md)**
 
-**En la página o la app de Claude**
+## Instálalo
 
-1. Entra a [claude.ai/customize/plugins](https://claude.ai/customize/plugins).
-2. Toca **Add** y luego **Add marketplace**.
+1. Entra a [claude.ai/customize/plugins](https://claude.ai/customize/plugins) con tu cuenta.
+2. Toca **Add** y después **Add marketplace**.
 3. Escribe `Pablo-Zpata/pabloz`.
-4. Elige el proyecto e instálalo.
+4. Busca **videos-cortos** e instálalo.
 
-**En Claude Code**
+¿Usas Claude Code? Escribe estas dos líneas:
 
 ```
 /plugin marketplace add Pablo-Zpata/pabloz
 /plugin install videos-cortos@pabloz
 ```
 
-Un plugin puede traer programas que corren en tu computador. Antes de instalar uno, de aquí o de cualquier parte, mira qué hace: cada proyecto lo explica en su página.
+Antes de instalar cualquier plugin, de aquí o de otra parte, mira qué hace. Cada proyecto lo explica en su página.
 
-## Seguridad
+## Más
 
-Si encuentras un fallo, mira [cómo avisar](SECURITY.md).
+- **Licencia:** [MIT](LICENSE). Úsalo, cámbialo y compártelo, también en tu negocio.
+- **¿Encontraste un fallo?** [Así puedes avisar](SECURITY.md).
 
-## Licencia
-
-[MIT](LICENSE): puedes usarlo, cambiarlo y compartirlo, también en tu negocio.
-
-Proyecto independiente. No pertenece a Anthropic ni está avalado por ella.
+Proyecto independiente: no pertenece a Anthropic ni está avalado por ella.
