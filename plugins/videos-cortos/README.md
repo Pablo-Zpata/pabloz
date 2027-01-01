@@ -1,6 +1,6 @@
 # Videos cortos
 
-**Cuéntale a Claude qué vendes. Te entrega un video que puedes grabar hoy con tu celular.**
+**Cuéntale a Claude qué vendes. Te entrega un guion que puedes grabar hoy con tu celular.**
 
 Sabes de lo tuyo, pero a la hora de grabar no sabes qué decir. Y cuando le pides ayuda a una inteligencia artificial, te devuelve un anuncio que nadie diría en voz alta.
 
