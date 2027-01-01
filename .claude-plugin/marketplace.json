@@ -1,0 +1,12 @@
+{
+  "name": "pabloz",
+  "description": "Proyectos gratuitos de Pablo Z para crear contenido y hacer marketing con Claude.",
+  "owner": { "name": "Pablo Z" },
+  "plugins": [
+    {
+      "name": "videos-cortos",
+      "source": "./plugins/videos-cortos",
+      "description": "De la idea al video listo para publicar en Reels, TikTok y Shorts: ficha de tu marca, ideas, guion para grabar y textos para cada red."
+    }
+  ]
+}
